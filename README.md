@@ -1,33 +1,33 @@
 # BillMate - Daily Sales Assistant
 A comprehensive billing and inventory management system designed for small to medium retail businesses.
 
-## 📋 Overview
+##  Overview
 
 BillMate is a Python-based sales assistant that streamlines daily retail operations. It provides a secure, efficient solution for managing products, processing sales, tracking inventory, and generating digital receipts. The system combines a MySQL backend with an intuitive console interface to deliver robust sales management capabilities.
 
-## ✨ Features
+##  Features
 
-### 🔐 Security & Access
+###  Security & Access
 - **Secure Authentication** - Password-protected access with SHA-256 encryption
 - **Protected Data** - Secure database connections and transaction handling
 
-### 📦 Inventory Management
+###  Inventory Management
 - **Add Products** - Complete product catalog management
 - **Stock Tracking** - Real-time inventory monitoring
 - **Update Functionality** - Modify product details and replenish stock
 - **Delete Items** - Remove products from catalog
 
-### 🛒 Sales Processing
+###  Sales Processing
 - **Smart Cart System** - Real-time cart management with stock validation
 - **GST Calculation** - Automatic tax computation for each item
 - **Digital Receipts** - Automatic generation of permanent transaction records
 
-### 📊 Reporting & Analytics
+###  Reporting & Analytics
 - **Sales History** - Complete transaction tracking and reporting
 - **Stock Analytics** - Inventory level monitoring
 - **Transaction Records** - Permanent digital receipt storage
 
-## 🛠 Technologies Used
+##  Technologies/Softwares Used
 
 ### Backend
 - **Python 3.x** - Core programming language
@@ -43,7 +43,7 @@ BillMate is a Python-based sales assistant that streamlines daily retail operati
 - **SHA-256** - Password hashing algorithm
 - **Input Validation** - Comprehensive data integrity checks
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 
@@ -105,7 +105,7 @@ BillMate/
 └── README.md        # This documentation
 ```
 
-## 🎯 Running the Application
+##  Running the Application
 
 ### Starting the Program
 
@@ -231,7 +231,7 @@ python main.py
    - Sales history preserved
    - Stock levels maintained
 
-## 🎮 Usage Guide
+##  Usage Guide
 
 ### Daily Operations
 
@@ -267,14 +267,14 @@ python main.py
 1. Add Product → 2. Verify Stock → 5. Add to Cart → 6. Review Cart → 7. Checkout
 ```
 
-## 🔒 Security Features
+##  Security Features
 
 - **SHA-256 Hashing**: Passwords are never stored in plain text
 - **Secure Input**: Password input hidden during typing
 - **Database Protection**: Proper credential management
 - **Transaction Integrity**: ACID compliance through proper commit/rollback
 
-## 💾 Data Storage
+##  Data Storage
 
 ### Database Structure
 - **Items Table**: Product catalog with stock levels
@@ -297,7 +297,7 @@ GRAND TOTAL: ₹164.00
 ==============================
 ```
 
-## 🆘 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues & Solutions
 
@@ -352,7 +352,7 @@ pip install mysql-connector-python
 - [ ] Sufficient disk space
 - [ ] Write permissions in directory
 
-## 📞 Support
+##  Support
 
 For additional assistance:
 1. Check MySQL server status and logs
